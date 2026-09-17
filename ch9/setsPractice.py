@@ -60,3 +60,64 @@
 # same approach as exer 4
 
 
+# 6. Symmetric difference for a diffing tool
+# You have old_tags = {"python", "backend", "api"} and new_tags = {"python", "frontend", "api"}. 
+# Using one set operation, find which tags changed (added or removed) — not which stayed the same.
+
+# print("Exer 6:")
+# old_tags = {"python", "backend", "api"}
+# new_tags = {"python", "frontend", "api"}
+# print(new_tags.symmetric_difference(old_tags))
+# print("\n\n")
+
+
+# 7. Set as a "seen" tracker
+# Write a function first_repeated_char(s) that returns the first character in a string that appears more than once, 
+# scanning left to right, using a set to track what you've "seen so far." Test it on "swiss" → should return "s".
+
+# print("Exer 7:")
+# def first_repeated_char(s):
+#     set_char = set()
+#     for char in s:
+#         if char not in set_char:
+#             set_char.add(char)
+#         else:
+#             return char
+        
+# print(first_repeated_char("repeat"))
+# print("\n\n")
+
+
+# 8. De-duplicate while preserving order
+# Given ["b", "a", "b", "c", "a", "d"], write code that removes duplicates but keeps the original order — 
+# a set alone won't do this. (Hint: think about what dict.fromkeys() guarantees, or track a "seen" set alongside a list.)
+
+# print("Exer 8:")
+# ex = ["b", "a", "b", "c", "a", "d"]
+# track = set()
+# ordered_list = []
+# for x in ex:
+#     if x not in track:
+#         track.add(x)
+#         ordered_list.append(x)
+# print(ordered_list)
+# print("\n\n")
+
+
+# 9. Subset checking for permissions
+# A user has user_perms = {"read", "write"}. An action requires required_perms = {"read", "write", "delete"}. 
+# Write a function can_perform(user_perms, required_perms) that returns whether the user has all the necessary permissions, using one set method — no loops.
+
+# print("Exer 9:")
+# user_perms = {"read", "write"}
+# required_perms = {"read", "write", "delete"}
+
+# def can_perform(user_perms, required_perms):
+#     # if required_perms.issubset(user_perms):
+#     #     return True
+#     # else:
+#     #     return False
+#     return required_perms.issubset(user_perms)
+
+# print(can_perform(user_perms, required_perms))
+# print("\n\n")
