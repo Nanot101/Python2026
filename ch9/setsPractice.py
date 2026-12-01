@@ -121,3 +121,15 @@
 
 # print(can_perform(user_perms, required_perms))
 # print("\n\n")
+
+
+# 10. Frozenset as a dict key
+# You're caching results of a function that takes a set of tags as input (order shouldn't matter, e.g., {"a","b"} and {"b","a"} should hit the same cache entry).
+# Write a memoizing wrapper that converts the input set to a frozenset before using it as a dict key. Prove that func({"a","b"}) and func({"b","a"}) return the 
+# cached result on the second call.
+
+cache = {} # empty dict
+
+def some_func(cache_set):
+    cache[cache_set] = 0.1
+
